@@ -72,7 +72,7 @@ function Address({ setCurrentSelectedAddress, selectedId }) {
             });
           }
         });
-  }
+   }
 
   function handleDeleteAddress(getCurrentAddress) {
     dispatch(
