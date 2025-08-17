@@ -22,7 +22,7 @@ const commonFeatureRouter = require("./routes/common/feature-routes");
 //create a separate file for this and then import/use that file here
 
 mongoose
-  .connect("mongodb+srv://ratneshjatav637:ratneshjatav909@cluster01.5ngb3.mongodb.net/")
+  .connect("mongodb+srv://ratneshjatav637:ratneshjatav637me@mernstack.9evltdc.mongodb.net/")
   .then(() => console.log("MongoDB connected"))
   .catch((error) => console.log(error));
 

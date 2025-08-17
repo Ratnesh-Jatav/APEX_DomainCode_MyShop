@@ -3,8 +3,8 @@ const multer = require("multer");
 
 cloudinary.config({
   cloud_name: "dqsrwvwud",
-  api_key: "886144868577562",
-  api_secret: "l-aT75eBHiy8Ygt9oa3VT9x_uZM",
+  api_key: "878245686937964",
+  api_secret: "lnwBJTaIqlNaPVuMWLsYKvy8XxQ",
 });
 
 const storage = new multer.memoryStorage();
